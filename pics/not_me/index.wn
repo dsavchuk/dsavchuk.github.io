@@ -1,0 +1,4 @@
+Attributes=serveall
+
+file=index.html
+Filter=~/dept/MYSQL/filter/dept_info

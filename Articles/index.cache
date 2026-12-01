@@ -1,0 +1,25 @@
+serveall=true
+
+file=index.html&filter=~/dept/MYSQL/filter/dept_info&content=text/html; charset=iso-8859-1&title=File index.html&attributes=32
+file=random.php&content=application/x-httpd-php&title=File random.php
+file=california.jpg&content=image/jpeg&title=File california.jpg
+file=sulfur.jpg&content=image/jpeg&title=File sulfur.jpg
+file=banff3.jpg&content=image/jpeg&title=File banff3.jpg
+file=death_valley.jpg&content=image/jpeg&title=File death_valley.jpg
+file=ros.jpg&content=image/jpeg&title=File ros.jpg
+file=kavkaz99.jpg&content=image/jpeg&title=File kavkaz99.jpg
+file=barcelona.jpg&content=image/jpeg&title=File barcelona.jpg
+file=new_orleans.jpg&content=image/jpeg&title=File new_orleans.jpg
+file=kanyon.jpg&content=image/jpeg&title=File kanyon.jpg
+file=peyto.jpg&content=image/jpeg&title=File peyto.jpg
+file=nut.jpg&content=image/jpeg&title=File nut.jpg
+file=front.jpg&content=image/jpeg&title=File front.jpg
+file=glasier1.jpg&content=image/jpeg&title=File glasier1.jpg
+file=banff2.jpg&content=image/jpeg&title=File banff2.jpg
+file=ny.jpg&content=image/jpeg&title=File ny.jpg
+file=colo.jpg&content=image/jpeg&title=File colo.jpg
+file=shadow.jpg&content=image/jpeg&title=File shadow.jpg
+file=dead_sea.jpg&content=image/jpeg&title=File dead_sea.jpg
+file=banff1.jpg&content=image/jpeg&title=File banff1.jpg
+file=glasier2.jpg&content=image/jpeg&title=File glasier2.jpg
+file=bigbend.jpg&content=image/jpeg&title=File bigbend.jpg

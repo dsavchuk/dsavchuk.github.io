@@ -1,0 +1,120 @@
+BODY { background: #eeeeee
+}
+SELECT.zelen {
+	ARROW-COLOR: #e9e9f3; SELECT-FACE-COLOR: #006b7f
+}
+.input {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; BORDER-LEFT: 0px; COLOR: #e9e9f3; BORDER-BOTTOM: 0px; FONT-FAMILY: Arial, Helvetica, sans-serif; FONT-SIZE: 10pt; BACKGROUND-COLOR: #006b7f
+}
+UL.tex {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+OL.ju {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: justify
+}
+P.h3center {
+	FONT-SIZE: 26pt; COLOR: #000000; FONT-FAMILY: Arial; TEXT-ALIGN: center; text-spacing: 10pt
+}
+P.hcenter_blue {
+	FONT-SIZE: 14pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: center; text-spacing: 10pt
+}
+P.hcenter {
+	FONT-SIZE: 14pt; COLOR: #000000; FONT-FAMILY: Arial; TEXT-ALIGN: center; text-spacing: 10pt
+}
+P.textc {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: center; text-spacing: 10pt
+}
+P       {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: justify
+}
+P.pcenter       {
+	FONT-SIZE: 10pt; COLOR: #565252; FONT-FAMILY: Arial; TEXT-ALIGN: center
+}
+P.text {
+	FONT-SIZE: 10pt; COLOR: #565252; FONT-FAMILY: Arial; TEXT-ALIGN: justify
+}
+P.alert {
+	FONT-SIZE: 12pt; COLOR: red; FONT-FAMILY: Arial; TEXT-ALIGN: justify
+}
+
+P.texti {
+	FONT-SIZE: 9pt; COLOR: #005966; FONT-STYLE: italic; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+P.text1 {
+  	FONT-SIZE: 12pt; FONT-WEIGHT: bold; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+P.texth {
+  	FONT-SIZE: 14pt; FONT-WEIGHT: bold; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+P.text_sm {
+	FONT-SIZE: 8pt; COLOR: black; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+P.text3 {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+P.text3c {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: center
+}
+P.text3r {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: right
+}
+P.tex {
+	FONT-SIZE: 11pt; COLOR: #005966; FONT-FAMILY: Times New Roman; TEXT-ALIGN: left
+}
+P.texc {
+	FONT-SIZE: 11pt; COLOR: #005966; FONT-FAMILY: Times New Roman; TEXT-ALIGN: center
+}
+P.te {
+	FONT-SIZE: 11pt; COLOR: #005966; FONT-FAMILY: Times New Roman; TEXT-ALIGN: justify
+}
+P.t {
+	FONT-SIZE: 11pt; COLOR: #005966; FONT-FAMILY: Times New Roman; TEXT-ALIGN: center
+}
+P.menu {
+	FONT-SIZE: 12pt; COLOR: #ffffff; FONT-FAMILY: Times New Roman; TEXT-ALIGN: center
+}
+A.menu {
+	BORDER-RIGHT: 0px; PADDING-RIGHT: 0pt; BORDER-TOP: 0px; PADDING-LEFT: 0pt; FONT-SIZE: 12pt; PADDING-BOTTOM: 0pt; MARGIN: 0pt; BORDER-LEFT: 0px; COLOR: #ffffff; TEXT-INDENT: 0pt; PADDING-TOP: 0pt; BORDER-BOTTOM: 0px; FONT-FAMILY: Arial; TEXT-DECORATION: none
+}
+A.menu:hover {
+	FONT-SIZE: 12pt; COLOR: #ffffff; TEXT-DECORATION: underline
+}
+TD.cen {
+	TEXT-ALIGN: center
+}
+
+TD.maroon {
+	background-color: #500000;
+}
+TD.menu {
+	background-color: #565252;
+}
+TD.tex {
+	FONT-SIZE: 11pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+TD.text {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left
+}
+TD.textc {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: center
+}
+TD.textcb {
+	FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: center; FONT-WEIGHT: bold;
+}
+li {
+	FONT-SIZE: 10pt; COLOR: #565252; FONT-FAMILY: Arial; TEXT-ALIGN: justify
+}
+table.text   {
+  margin-left: 1em; margin-top: 1.5em;  margin-bottom: 2em;
+  border-collapse: collapse;
+  border: 1px solid gray;
+}
+table.text td {
+  FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left; border: 1px solid gray; padding: 0.5em;
+}
+table.text th {
+  FONT-SIZE: 10pt; COLOR: #005966; FONT-FAMILY: Arial; TEXT-ALIGN: left;
+  padding: 0.5em;
+  vertical-align: top; font-weight: bold;
+  border: 1px solid gray;
+}

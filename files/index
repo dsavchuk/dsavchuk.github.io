@@ -1,0 +1,7 @@
+Owner=mailto:dsavchuk@math.binghamton.edu
+Attributes=serveall
+
+file=index.html
+filter=/home/wn/dsavchuk/teaching/2011A_math130_math_in_action/filter
+Includes=sections.html
+attributes=dynamic,non-cachable
